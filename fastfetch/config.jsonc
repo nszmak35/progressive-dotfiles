@@ -1,0 +1,113 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+
+    "logo": {
+        "type": "builtin",
+        "source": "void",
+        "color": {
+            "1": "#6B3537",
+            "2": "#875C5D",
+            "3": "#946E6F",
+            "4": "#AC8E8E",
+            "5": "#6B3537"
+        }
+    },
+
+    "display": {
+        "color": {
+            "separator": "#6B3537"
+        },
+        "separator": " \ue0b0 "
+    },
+
+    "modules": [
+        {
+            "type": "title",
+            "color": {
+                "user": "#6B3537",
+                "host": "#946E6F",
+                "at": "#875C5D",
+                "separator": "#AC8E8E"
+            }
+        },
+        {
+            "type": "separator",
+            "text": "  "
+        },
+        {
+            "type": "os",
+            "keyColor": "#6B3537"
+        },
+        {
+            "type": "host",
+            "keyColor": "#946E6F"
+        },
+        {
+            "type": "kernel",
+            "keyColor": "#6B3537"
+        },
+        {
+            "type": "uptime",
+            "keyColor": "#946E6F"
+        },
+        {
+            "type": "packages",
+            "keyColor": "#875C5D"
+        },
+        {
+            "type": "shell",
+            "keyColor": "#946E6F"
+        },
+        {
+            "type": "de",
+            "keyColor": "#6B3537"
+        },
+        {
+            "type": "wm",
+            "keyColor": "#875C5D"
+        },
+        {
+            "type": "icons",
+            "keyColor": "#946E6F"
+        },
+        {
+            "type": "font",
+            "keyColor": "#6B3537"
+        },
+        {
+            "type": "cursor",
+            "keyColor": "#946E6F"
+        },
+        {
+            "type": "terminal",
+            "keyColor": "#6B3537"
+        },
+        {
+            "type": "terminalfont",
+            "keyColor": "#946E6F"
+        },
+        {
+            "type": "cpu",
+            "keyColor": "#875C5D"
+        },
+        {
+            "type": "memory",
+            "keyColor": "#6B3537"
+        },
+        {
+            "type": "disk",
+            "keyColor": "#946E6F"
+        },
+        {
+            "type": "battery",
+            "keyColor": "#7C9A6A"
+        },
+        {
+            "type": "break"
+        },
+        {
+            "type": "colors",
+            "palette": true
+        }
+    ]
+}

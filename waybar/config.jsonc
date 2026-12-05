@@ -1,0 +1,137 @@
+{
+    "layer": "top",
+    "position": "bottom",
+    "height": 30,
+    "spacing": 0,
+
+    "margin-top": 0,
+    "margin-bottom": 10,
+    "margin-left": 420,
+    "margin-right": 420,
+
+    "modules-left": [
+        "custom/logo",
+        "ext/workspaces",
+				"custom/mode",
+				"custom/window"
+    ],
+    "modules-center": [
+        "clock"
+    ],
+    "modules-right": [
+        "custom/language",
+        "battery",
+        "custom/browser",
+        "network",
+        "custom/power",
+        "tray"
+    ],
+
+    "custom/logo": {
+        "format": "",
+        "tooltip": false,
+        "on-click": "rofi -show drun -theme ~/.config/rofi/we.rasi.d"
+    },
+
+    "ext/workspaces": {
+        "disable-scroll": true,
+        "all-outputs": true,
+        "warp-on-scroll": false,
+				"on-click": "activate",
+        "format": "{name}",
+        "persistent-workspaces": {
+            "*": 9
+        }
+    },
+
+    "custom/browser": {
+        "format": "",
+        "tooltip": false,
+        "on-click": "pavucontrol"
+    },
+
+    "dwl/tags": {
+        "num-tags": 9,
+        "hide-vacant": false
+    },
+
+	"custom/window": {
+        "exec": "progressivectl watch-focus get-title",
+				"reatart-interval": 1,
+				"max-length": 30,
+				"return-type": "string",
+				"on-click": "progressivectl focus next",
+        "format": " {}",
+        "tooltip": false
+    },
+
+	"custom/mode": {
+        "exec": "progressivectl watch-mode get-mode",
+				"reatart-interval": 1,
+				"return-type": "string",
+        "format": " [ {} ]",
+				"on-click": "progressivectl mode ",
+        "tooltip": false
+    },
+
+	"dwl/window": {
+	    "max-length": 30,
+	    "format": "[ {layout} ] {title} ",
+			"on-click": "soluxctl set-layout",
+			"tooltip": false
+	},
+
+    "clock": {
+        "format": "{:L%A %H:%M}",
+        "interval": 1,
+        "tooltip": false
+    },
+
+	"custom/language": {
+        "exec": "progressivectl watch-kblayout get-name",
+        "reatart-interval": 1,
+				"return-type": "string",
+        "format": "{}",
+				"on-click": "progressivectl kblayout",
+        "tooltip": false
+    },
+
+    "battery": {
+        "states": {
+            "good": 95,
+            "warning": 30,
+            "critical": 15
+        },
+        "format": "{capacity}% {icon}",
+        "format-charging": "{capacity}% 󰂄",
+        "format-plugged": "{capacity}% ",
+        "format-alt": "{time} {icon}",
+        "format-icons": ["󰂎", "󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"],
+        "tooltip-format": "{timeTo} ({capacity}%)"
+    },
+
+    "custom/voice": {
+    	"format": "",
+    	"tooltip": false,
+    	"on-click": "pavucontrol"
+	},
+
+    "network": {
+        "format-wifi": "",
+        "format-ethernet": "󰈀",
+        "format-disconnected": "󰤮",
+        "on-click": "nm-connection-editor",
+        "tooltip": false
+    },
+
+    "tray": {
+    	"icon-size": 24,
+    	"spacing": 10
+    },
+
+    "custom/power": {
+        "format": "",
+        "on-click": "~/.config/mango/waybar/scripts/power-menu.sh",
+        "tooltip": false
+    }
+}

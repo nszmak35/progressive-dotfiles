@@ -1,0 +1,11 @@
+* {
+    bg-col:       #ECE6E5;
+    bg-col-light: #ECE6E5;
+    border-col:   #DDD1D0;
+    selected-col: #DDD1D0;
+    blue:         #6B3537;
+    fg-col:       #6B3537;
+    fg-col2:      #946E6F;
+    grey:         #946E6F;
+    width:        600;
+}
