@@ -75,9 +75,6 @@ cp -r progressive waybar rofi wate kwsh qutebrowser btop fastfetch ~/.config/
 
 mkdir -p ~/.config/nvim
 cp nvim/init.vim ~/.config/nvim/init.vim     # then run :PlugInstall
-
-mkdir -p ~/.themes
-cp -r mygtktheme ~/.themes/greymon           # or /usr/share/themes/greymon; select it with nwg-look
 ```
 
 Things to adjust for your machine:
