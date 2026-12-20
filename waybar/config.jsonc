@@ -131,7 +131,7 @@
 
     "custom/power": {
         "format": "",
-        "on-click": "~/.config/mango/waybar/scripts/power-menu.sh",
+        "on-click": "progressivectl quit",
         "tooltip": false
     }
 }
